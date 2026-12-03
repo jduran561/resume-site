@@ -5,26 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Juan Duran - Identity & Access Management Professional with CompTIA Security+, Network+, and ITIL certifications. Experienced in Entra ID governance, security incident response, and access automation.">
-    <meta name="keywords" content="Identity and Access Management, IAM, Entra ID, CompTIA Security+, Security Analyst, Juan Duran">
+    <meta name="description" content="Juan Duran - Security Operations professional with CompTIA Security+, Network+, and ITIL 4 certifications. Experienced in incident investigation, log analysis across EDR and secure web gateway platforms, and Entra ID access auditing.">
+    <meta name="keywords" content="SOC Analyst, Security Operations, Incident Response, SIEM, EDR, SentinelOne, Netskope, Entra ID, CompTIA Security+, Juan Duran">
     <meta name="author" content="Juan Duran">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://juanduran.me/">
 
     <!-- Open Graph Meta Tags for Social Sharing -->
-    <meta property="og:title" content="Juan Duran - Identity & Access Management Professional">
-    <meta property="og:description" content="Identity and security-focused IT professional with 4+ years of experience in Entra ID governance, security incident response, and access automation. Pursuing Microsoft SC-300 certification.">
+    <meta property="og:title" content="Juan Duran - Security Operations & Incident Response">
+    <meta property="og:description" content="Security-focused IT professional with 4 years of enterprise experience in incident investigation, event log analysis, and security operations. CompTIA Security+ and Network+ certified.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://juanduran.me/">
     <meta property="og:site_name" content="Juan Duran - Resume">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Juan Duran - Identity & Access Management Professional">
-    <meta name="twitter:description" content="Identity and security-focused IT professional with 4+ years of experience in Entra ID governance, security incident response, and access automation.">
+    <meta name="twitter:title" content="Juan Duran - Security Operations & Incident Response">
+    <meta name="twitter:description" content="Security-focused IT professional with 4 years of enterprise experience in incident investigation, event log analysis, and security operations.">
 
-    <title>Juan Duran - Identity & Access Management Professional | Resume</title>
+    <title>Juan Duran - Security Operations & Incident Response | Resume</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -67,6 +67,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -81,7 +82,7 @@
                 VISITORS: <span id="visitorCount">Loading...</span>
             </div>
             <h1 class="hero-title" id="hero-title">Juan D Duran Rayo</h1>
-            <p class="hero-subtitle">Identity & Access Management Professional</p>
+            <p class="hero-subtitle">Security Operations &amp; Incident Response</p>
         </header>
 
         <main class="content">
@@ -89,11 +90,11 @@
             <section class="section" id="about" aria-labelledby="about-title" data-animate>
                 <h2 class="section-title" id="about-title">⚡Professional Summary</h2>
                 <p class="professional-summary">
-                    Identity and security-focused IT professional with 4+ years supporting enterprise Microsoft 365 and hybrid
-                    Entra ID environments. Hands-on experience with identity lifecycle management, external/B2B access governance,
-                    access control policy, and security incident response. Automates identity auditing and reporting with
-                    PowerShell and Microsoft Graph. CompTIA Security+ and Network+ certified; pursuing Microsoft SC-300
-                    (Identity and Access Administrator). Seeking an Identity & Access Management or Security Analyst role.
+                    Security-focused IT professional with 4 years of experience in enterprise environments, specializing in
+                    incident investigation and security operations. CompTIA Security+ and Network+ certified, with hands-on
+                    experience investigating and documenting incidents (including a vishing attack that delivered obfuscated
+                    PowerShell), reviewing event logs across Netskope and SentinelOne, and presenting findings and remediation
+                    steps to both technical teams and non-technical stakeholders.
                 </p>
             </section>
 
@@ -102,20 +103,8 @@
                 <h2 class="section-title" id="skills-title">💪 Skills</h2>
                 <div class="quirk-container">
                     <div class="quirk-card">
-                        <div class="quirk-name">Identity & Access Management</div>
-                        <p>Entra ID (hybrid), Active Directory, Conditional Access, access reviews, B2B/external identity, provisioning/deprovisioning, SSO</p>
-                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar empty"></div>
-                        </div>
-                    </div>
-
-                    <div class="quirk-card">
                         <div class="quirk-name">Security Operations</div>
-                        <p>Incident response & documentation, email security analysis (SPF/DKIM/DMARC), phishing/BEC identification, endpoint isolation</p>
+                        <p>Incident investigation and documentation, event and log analysis, SIEM (ELK), EDR (SentinelOne), secure web gateway and DLP (Netskope), phishing/vishing analysis, indicators of compromise, remediation tracking</p>
                         <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
                             <div class="power-bar"></div>
                             <div class="power-bar"></div>
@@ -126,37 +115,49 @@
                     </div>
 
                     <div class="quirk-card">
-                        <div class="quirk-name">Automation & Scripting</div>
-                        <p>PowerShell, Microsoft Graph PowerShell SDK, automated compliance auditing & reporting</p>
+                        <div class="quirk-name">Identity &amp; Access</div>
+                        <p>Microsoft Entra ID, on-premises Active Directory, hybrid identity, guest access lifecycle, access reviews, permission auditing</p>
+                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar empty"></div>
+                        </div>
+                    </div>
+
+                    <div class="quirk-card">
+                        <div class="quirk-name">Networking</div>
+                        <p>TCP/IP, DNS, application-layer protocols, subnetting, firewalls, VLANs, Cisco routing and switching, VPN, 802.1X</p>
+                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar empty"></div>
+                        </div>
+                    </div>
+
+                    <div class="quirk-card">
+                        <div class="quirk-name">Platforms</div>
+                        <p>Windows, macOS, Linux (Ubuntu/Kali), Microsoft 365 Admin, Exchange, Intune, Autopilot, Azure, Zendesk</p>
+                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar"></div>
+                            <div class="power-bar empty"></div>
+                        </div>
+                    </div>
+
+                    <div class="quirk-card">
+                        <div class="quirk-name">Data &amp; Scripting</div>
+                        <p>PowerShell, Excel (pivot/multi-sheet reporting), regex, Linux CLI (grep/awk)</p>
                         <div class="quirk-level" role="img" aria-label="Skill level: 3 out of 5">
                             <div class="power-bar"></div>
                             <div class="power-bar"></div>
                             <div class="power-bar"></div>
                             <div class="power-bar empty"></div>
-                            <div class="power-bar empty"></div>
-                        </div>
-                    </div>
-
-                    <div class="quirk-card">
-                        <div class="quirk-name">Governance & Documentation</div>
-                        <p>ITIL 4, data classification, access reviews, vendor risk evaluation, incident reporting, knowledge base authoring</p>
-                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar empty"></div>
-                        </div>
-                    </div>
-
-                    <div class="quirk-card">
-                        <div class="quirk-name">Platforms & Tools</div>
-                        <p>Microsoft 365 Admin, Exchange Online, SharePoint, Windows 10/11, Linux, Zendesk, Oomnitza</p>
-                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
                             <div class="power-bar empty"></div>
                         </div>
                     </div>
@@ -174,21 +175,20 @@
                             <div class="job-title">Desktop Support Specialist</div>
                             <div class="job-date">December 2024 – Present | Tustin, CA</div>
                             <div class="job-description">
-                                • Administered Entra ID hybrid identity for ~1,500 employees across 11 offices, managing provisioning, access control, and least-privilege enforcement<br>
-                                • Provided remote technical support for 5–6 offices nationwide (out of 11 total locations)<br>
-                                • Consistently ranked top performer in Freshservice and Zendesk ticket resolution<br>
-                                <strong>Key Accomplishments:</strong><br>
-                                • <strong>Designed external access lifecycle process</strong> using Entra ID access reviews — provisioning, business-owner accountability, and guest/vendor offboarding<br>
-                                • <strong>Conducted identity governance audit</strong> to identify stale/unused guest and external accounts by risk profile<br>
-                                • <strong>Automated Entra ID compliance auditing</strong> with PowerShell and Microsoft Graph, producing structured group membership and access-anomaly reports<br>
-                                • <strong>First responder on a social engineering incident</strong> (IT-support impersonation, malicious PowerShell) — endpoint isolation, evidence capture, and post-incident report<br>
-                                • Analyzed email headers and SPF/DKIM/DMARC results to identify BEC and phishing precursors to voice-based social engineering<br>
-                                • Led adaptation during Freshservice → Zendesk transition, maintaining high performance
+                                • <strong>Investigated and documented two security incidents</strong> — a vishing attack delivering obfuscated PowerShell and a compromised third-party vendor endpoint — mapping the attack chain, containment actions, and remediation steps, and reporting findings to the security team<br>
+                                • Reviewed security event logs across <strong>Netskope</strong> (secure web gateway/DLP) and <strong>SentinelOne</strong> (EDR) to support endpoint investigations, policy-violation troubleshooting, and incident documentation<br>
+                                • Supported the enterprise migration to the Netskope secure web gateway platform across US offices<br>
+                                • <strong>Built a PowerShell-based compliance audit across 55 Microsoft Entra ID groups</strong>, producing a multi-sheet report on membership, ownership, and access gaps that drove remediation<br>
+                                • Authored guest access lifecycle proposals for Entra ID external identities, addressing stale accounts and unreviewed third-party access<br>
+                                • Provisioned and hardened endpoints through Windows Autopilot and Intune, enforcing baseline configuration and compliance policy<br>
+                                • Developed Proofpoint phishing awareness training materials for company-wide rollout<br>
+                                • Delivered technical support to 11 US offices; <strong>ranked first in ticket resolution volume</strong> within the Help Desk group
                             </div>
                         </div>
                         <div class="company-logo">
                             <img src="https://res.cloudinary.com/triconresidential/images/f_auto,q_auto/v1763162088/website_uploads/tricon-social-1200x630-1/tricon-social-1200x630-1.png?_i=AA"
                                  alt="Tricon Residential Logo"
+                                 data-fallback="Tricon"
                                  loading="lazy"
                                  decoding="async">
                         </div>
@@ -202,16 +202,15 @@
                             <div class="job-title">Help Desk Support</div>
                             <div class="job-date">May 2023 – December 2024 | Anaheim, CA</div>
                             <div class="job-description">
-                                • Delivered technical assistance across various departments, successfully enhancing system reliability in a manufacturing setting<br>
-                                • Configured and utilized networking equipment such as crimpers, punch-down tools, and VLANs to ensure stable and effective connectivity<br>
-                                <strong>Key Accomplishments:</strong><br>
-                                • <strong>Network Infrastructure Setup:</strong> Configured and deployed network switches and hubs, resulting in a <strong>20% improvement in data flow efficiency</strong> across departments<br>
-                                • <strong>Increased remote access uptime by 85%</strong>, facilitating seamless VPN connectivity for both iOS and Android devices
+                                • Integrated Microsoft Entra ID with on-premises Active Directory using Entra Connect, establishing hybrid identity and improving directory management<br>
+                                • Configured and deployed Cisco switches, VLANs, and structured cabling to support departmental network traffic<br>
+                                • <strong>Improved remote access reliability by 85%</strong> for iOS and Android users, enabling dependable VPN connectivity
                             </div>
                         </div>
                         <div class="company-logo">
                             <img src="https://coastsign.com/wp-content/uploads/2020/12/CoastSign_Logo-2020.png"
                                  alt="Coast Sign Logo"
+                                 data-fallback="Coast Sign"
                                  loading="lazy"
                                  decoding="async">
                         </div>
@@ -222,19 +221,31 @@
                     <div class="experience-header">
                         <div class="experience-details">
                             <h3 class="company-name">Litigation Practice Group</h3>
-                            <div class="job-title">Help Desk Support I</div>
+                            <div class="job-title">Help Desk Support</div>
                             <div class="job-date">June 2022 – May 2023 | Tustin, CA</div>
                             <div class="job-description">
-                                • Managed 30–50 support tickets weekly for attorneys and staff<br>
-                                • Collaborated on process improvements to boost team efficiency<br>
-                                <strong>Key Accomplishments:</strong><br>
-                                • Created knowledge base that enabled <strong>30% of tickets to be resolved independently</strong><br>
-                                • Achieved <strong>95% first-call resolution</strong>, increasing satisfaction scores by <strong>15%</strong><br>
-                                • Introduced ticket prioritization system for faster response times
+                                • Managed 30–50 weekly support tickets for attorneys and staff, resolving <strong>95% of inquiries on first call</strong> and raising satisfaction scores by <strong>15%</strong><br>
+                                • Built a knowledge base for common issues, enabling the team to resolve <strong>30% of tickets independently</strong>
                             </div>
                         </div>
                     </div>
                 </article>
+            </section>
+
+            <!-- Security Projects Section -->
+            <section class="section" id="projects" aria-labelledby="projects-title" data-animate>
+                <h2 class="section-title" id="projects-title">🛡️ Security Projects</h2>
+                <div class="quirk-container">
+                    <div class="quirk-card">
+                        <div class="quirk-name">SIEM Homelab</div>
+                        <p>Deployed an ELK stack on Ubuntu to ingest and parse host and network logs, building detection queries and dashboards for alert triage and investigation practice.</p>
+                    </div>
+
+                    <div class="quirk-card">
+                        <div class="quirk-name">Malware Analysis Study</div>
+                        <p>Working through <em>Practical Malware Analysis</em> to build static and dynamic analysis fundamentals, with ongoing hands-on practice on TryHackMe.</p>
+                    </div>
+                </div>
             </section>
 
             <!-- Certifications Section -->
@@ -246,44 +257,40 @@
                         <div class="cert-image-container">
                             <img src="https://www.clemson.edu/centers-institutes/thinkclemson/images/security-plus.png"
                                  alt="CompTIA Security+ Certification Badge"
+                                 data-fallback="Security+"
                                  style="width:120px;"
                                  loading="lazy"
                                  decoding="async">
                         </div>
                         <div class="quirk-name">CompTIA Security+ (SY0-701)</div>
-                        <p>Validated expertise in cybersecurity threats, risk management, and incident response.</p>
+                        <p>Earned September 2024. Validated expertise in cybersecurity threats, risk management, and incident response.</p>
                     </div>
 
                     <div class="quirk-card">
                         <div class="cert-image-container">
                             <img src="https://www.kindpng.com/picc/m/440-4408676_comptia-network-comptia-security-sy0-501-hd-png.png"
                                  alt="CompTIA Network+ Certification Badge"
+                                 data-fallback="Network+"
                                  style="width:180px;"
                                  loading="lazy"
                                  decoding="async">
                         </div>
                         <div class="quirk-name">CompTIA Network+ (N10-008)</div>
-                        <p>Proven skills in network configuration, troubleshooting, and security fundamentals.</p>
+                        <p>Earned April 2024. Proven skills in network configuration, troubleshooting, and security fundamentals.</p>
                     </div>
 
                     <div class="quirk-card">
                         <div class="cert-image-container">
                             <img src="https://badges.peoplecert.org/Badges/Template/en/1140/63804148-665A-4881-AAC6-EAEC58799A85"
                                  alt="ITIL 4 Foundation Certification Badge"
+                                 data-fallback="ITIL 4"
                                  style="width:140px;"
                                  loading="lazy"
                                  decoding="async">
                         </div>
                         <div class="quirk-name">ITIL 4 Foundation</div>
-                        <p>Certified in IT service management best practices for efficient support delivery.</p>
+                        <p>Earned December 2025. Certified in IT service management best practices for efficient support delivery.</p>
                     </div>
-
-                    <div class="quirk-card">
-                        <div class="quirk-name">Microsoft SC-300: Identity and Access Administrator</div>
-                        <p>In Progress (target: Q4 2026)</p>
-                    </div>
-
-                    <!-- Swap in the official badge image once earned -->
 
                 </div>
             </section>
@@ -296,18 +303,8 @@
                     <div class="experience-header">
                         <div class="experience-details">
                             <h3 class="company-name">Fullerton College</h3>
-                            <div class="job-title">A.A.S. in Computer Information Systems</div>
-                            <div class="job-date">Completed May 2022</div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="experience-item">
-                    <div class="experience-header">
-                        <div class="experience-details">
-                            <h3 class="company-name">Western Governors University (WGU)</h3>
-                            <div class="job-title">B.S. in Cybersecurity</div>
-                            <div class="job-date">In Progress</div>
+                            <div class="job-title">Associate Degree, Computer Information Systems</div>
+                            <div class="job-date">May 2022</div>
                         </div>
                     </div>
                 </article>

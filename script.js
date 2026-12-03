@@ -465,3 +465,34 @@ window.addEventListener('offline', () => {
     console.log('🔴 Connection lost');
     document.getElementById('visitorCount').textContent = 'offline';
 });
+
+// ===========================================
+// 11. LOGO / BADGE FALLBACKS
+// ===========================================
+// Logos and cert badges are hotlinked from third-party sites, which can
+// move or delete them at any time. If one fails to load, replace it with a
+// text badge (set via data-fallback, or the image's alt text) instead of
+// showing a broken-image icon.
+function initLogoFallbacks() {
+    const logos = document.querySelectorAll('.company-logo img, .cert-image-container img');
+
+    const swapForBadge = (img) => {
+        const badge = document.createElement('span');
+        badge.className = 'logo-fallback';
+        badge.textContent = img.dataset.fallback || img.alt.replace(/\s*(Logo|Certification Badge)$/i, '');
+        badge.setAttribute('role', 'img');
+        badge.setAttribute('aria-label', img.alt);
+        img.replaceWith(badge);
+    };
+
+    logos.forEach(img => {
+        // Already failed before this script ran
+        if (img.complete && img.naturalWidth === 0 && img.src) {
+            swapForBadge(img);
+            return;
+        }
+        img.addEventListener('error', () => swapForBadge(img), { once: true });
+    });
+}
+
+initLogoFallbacks();
