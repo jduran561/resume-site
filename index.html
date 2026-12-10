@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
 
     <!-- SEO Meta Tags -->
     <meta name="description" content="Juan Duran - Identity & Access Management Professional with CompTIA Security+, Network+, and ITIL certifications. Experienced in Entra ID governance, security incident response, and access automation.">
@@ -26,341 +27,235 @@
 
     <title>Juan Duran - Identity & Access Management Professional | Resume</title>
 
-    <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==">
-
-    <!-- External Stylesheets -->
     <link rel="stylesheet" href="styles.css">
 
-    <!-- Anime.js Animation Library (deferred + Subresource Integrity) -->
-    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"
-            integrity="sha384-oLmuahJgYYR1aWgZwdMQQ2AClE6A2eEwV2x1Z7cbIHehfkkmommQLH3wX1NDEszb"
-            crossorigin="anonymous"
-            defer></script>
+    <!-- anime.js 3.2.1 (MIT), self-hosted. Motion is an extra: the page is complete without it. -->
+    <script src="vendor/anime-3.2.1.min.js" defer></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="action-lines" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <div class="container">
-        <!-- Navigation - Ready for blog section -->
-        <nav class="main-nav" role="navigation" aria-label="Main navigation">
-            <div class="nav-brand">
-                <span style="font-family: 'Bangers', cursive; font-size: 1.5em; color: #ffeb3b;">JD</span>
+    <div class="statusbar">
+        <div class="inner">
+            <span><span class="dot" aria-hidden="true"></span>STATUS: <span class="ok">OPEN TO IAM / SECURITY ANALYST ROLES</span></span>
+            <span class="hide-sm">NODE: ANAHEIM, CA</span>
+            <span class="right">
+                <span class="hide-sm">UPTIME: 4+ YRS IN IT</span>
+                <span role="status" aria-live="polite">VISITORS: <span id="visitorCount">…</span></span>
+                <span>LOCAL <span id="clock">--:--:--</span> PT</span>
+            </span>
+        </div>
+    </div>
+
+    <div class="wrap">
+        <header class="hero">
+            <div class="prompt" aria-hidden="true">C:\operators&gt; whoami<span class="caret"></span></div>
+            <h1>Juan D. <span class="accent">Duran</span> Rayo</h1>
+            <p class="role">Identity &amp; Access Management · <b>Security Operations</b></p>
+            <p class="summary">
+                Identity and security-focused IT professional with <strong>4+ years</strong> supporting enterprise
+                Microsoft 365 and hybrid Entra ID environments. Hands-on with identity lifecycle management,
+                external/B2B access governance, access control policy, and <strong>security incident response</strong> —
+                including first response on a live social-engineering attack. Automates identity auditing and
+                reporting with PowerShell and Microsoft Graph. CompTIA Security+ and Network+ certified; pursuing
+                Microsoft SC-300.
+            </p>
+            <div class="cta-row">
+                <a class="btn primary" href="#experience">View operations log</a>
+                <a class="btn" href="https://www.linkedin.com/in/jduran-it" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a class="btn" href="https://github.com/jduran561" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <button class="btn ghost" id="copyEmail" type="button">Copy email</button>
             </div>
-
-            <!-- Dark Mode Toggle -->
-            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
-                <span class="sun-icon">☀️</span>
-                <span class="moon-icon">🌙</span>
-            </button>
-
-            <!-- Hamburger Menu Button -->
-            <button class="hamburger" id="hamburgerMenu" aria-label="Toggle navigation menu" aria-expanded="false">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home" class="active" aria-current="page">Resume</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <!-- Uncomment when blog is ready:
-                <li><a href="blog.html">Blog</a></li>
-                -->
-            </ul>
-        </nav>
-
-        <header class="hero-header" id="home">
-            <div class="visitor-badge" role="status" aria-live="polite">
-                VISITORS: <span id="visitorCount">Loading...</span>
+            <div class="readouts">
+                <div class="readout"><div class="num"><span class="count" data-target="4">4</span><em>+</em></div><div class="lbl">Years in IT</div></div>
+                <div class="readout"><div class="num">~<span class="count" data-target="1500" data-comma="1">1,500</span></div><div class="lbl">Identities administered</div></div>
+                <div class="readout"><div class="num"><span class="count" data-target="11">11</span></div><div class="lbl">Offices supported</div></div>
+                <div class="readout"><div class="num"><span class="count" data-target="95">95</span><em>%</em></div><div class="lbl">First-call resolution</div></div>
             </div>
-            <h1 class="hero-title" id="hero-title">Juan D Duran Rayo</h1>
-            <p class="hero-subtitle">Identity & Access Management Professional</p>
         </header>
 
-        <main class="content">
-            <!-- About Section -->
-            <section class="section" id="about" aria-labelledby="about-title" data-animate>
-                <h2 class="section-title" id="about-title">⚡Professional Summary</h2>
-                <p class="professional-summary">
-                    Identity and security-focused IT professional with 4+ years supporting enterprise Microsoft 365 and hybrid
-                    Entra ID environments. Hands-on experience with identity lifecycle management, external/B2B access governance,
-                    access control policy, and security incident response. Automates identity auditing and reporting with
-                    PowerShell and Microsoft Graph. CompTIA Security+ and Network+ certified; pursuing Microsoft SC-300
-                    (Identity and Access Administrator). Seeking an Identity & Access Management or Security Analyst role.
-                </p>
+        <main id="main">
+            <section aria-labelledby="case-h">
+                <div class="sec-head"><span class="tag">// 01</span><h2 id="case-h">Featured Incident</h2><span class="rule"></span></div>
+                <article class="casefile reveal">
+                    <div class="cf-top">
+                        <span class="sev">SEV-2</span>
+                        <span class="cf-id">CASE FILE · SOCIAL ENGINEERING / MALICIOUS POWERSHELL</span>
+                        <span class="cf-status">STATUS: CONTAINED · REPORT FILED</span>
+                    </div>
+                    <h3>First responder: IT-support impersonation attack</h3>
+                    <p>
+                        A threat actor impersonating IT support talked an employee into running a malicious PowerShell
+                        payload. Juan was first on the case — isolating the endpoint, preserving evidence, and tracing the
+                        lure back through email headers and SPF/DKIM/DMARC results to the phishing and voice-based social
+                        engineering that preceded it.
+                    </p>
+                    <div class="track" aria-hidden="true"><div class="fill" id="trackFill"></div></div>
+                    <ol class="timeline">
+                        <li class="tstep"><div class="t">Detect</div><p>Identified the impersonation attempt and the malicious PowerShell execution.</p></li>
+                        <li class="tstep"><div class="t">Contain</div><p>Isolated the affected endpoint to cut off further attacker activity.</p></li>
+                        <li class="tstep"><div class="t">Investigate</div><p>Captured evidence and analyzed email headers, SPF/DKIM/DMARC, and BEC/phishing precursors.</p></li>
+                        <li class="tstep"><div class="t">Report</div><p>Documented the incident end-to-end in a post-incident report for the security team.</p></li>
+                    </ol>
+                </article>
             </section>
 
-            <!-- Skills Section -->
-            <section class="section" id="skills" aria-labelledby="skills-title" data-animate>
-                <h2 class="section-title" id="skills-title">💪 Skills</h2>
-                <div class="quirk-container">
-                    <div class="quirk-card">
-                        <div class="quirk-name">Identity & Access Management</div>
-                        <p>Entra ID (hybrid), Active Directory, Conditional Access, access reviews, B2B/external identity, provisioning/deprovisioning, SSO</p>
-                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar empty"></div>
-                        </div>
-                    </div>
+            <section id="experience" aria-labelledby="exp-h">
+                <div class="sec-head"><span class="tag">// 02</span><h2 id="exp-h">Operations Log — Experience</h2><span class="rule"></span></div>
 
-                    <div class="quirk-card">
-                        <div class="quirk-name">Security Operations</div>
-                        <p>Incident response & documentation, email security analysis (SPF/DKIM/DMARC), phishing/BEC identification, endpoint isolation</p>
-                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar empty"></div>
+                <article class="job reveal">
+                    <div class="job-head">
+                        <div class="plate"><img src="images/tricon-logo.png" alt="Tricon Residential logo" width="1200" height="630" decoding="async"></div>
+                        <div class="meta">
+                            <h3>Tricon Residential</h3>
+                            <div class="title">Desktop Support Specialist</div>
+                            <div class="when">DEC 2024 — PRESENT · TUSTIN, CA</div>
                         </div>
                     </div>
+                    <ul>
+                        <li>Administered Entra ID hybrid identity for <strong>~1,500 employees across 11 offices</strong>, managing provisioning, access control, and least-privilege enforcement</li>
+                        <li>Provided remote technical support for 5–6 offices nationwide (out of 11 total locations)</li>
+                        <li>Consistently ranked top performer in Freshservice and Zendesk ticket resolution</li>
+                    </ul>
+                    <div class="wins">
+                        <div class="wins-label">Key accomplishments</div>
+                        <ul>
+                            <li>Designed <strong>external access lifecycle process</strong> using Entra ID access reviews — provisioning, business-owner accountability, and guest/vendor offboarding</li>
+                            <li>Conducted <strong>identity governance audit</strong> to identify stale/unused guest and external accounts by risk profile</li>
+                            <li><strong>Automated Entra ID compliance auditing</strong> with PowerShell and Microsoft Graph, producing structured group membership and access-anomaly reports</li>
+                            <li><strong>First responder on a social engineering incident</strong> (IT-support impersonation, malicious PowerShell) — endpoint isolation, evidence capture, and post-incident report</li>
+                            <li>Analyzed email headers and SPF/DKIM/DMARC results to identify BEC and phishing precursors to voice-based social engineering</li>
+                            <li>Led adaptation during Freshservice → Zendesk transition, maintaining high performance</li>
+                        </ul>
+                    </div>
+                </article>
 
-                    <div class="quirk-card">
-                        <div class="quirk-name">Automation & Scripting</div>
-                        <p>PowerShell, Microsoft Graph PowerShell SDK, automated compliance auditing & reporting</p>
-                        <div class="quirk-level" role="img" aria-label="Skill level: 3 out of 5">
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar empty"></div>
-                            <div class="power-bar empty"></div>
+                <article class="job reveal">
+                    <div class="job-head">
+                        <div class="plate"><img src="images/coast-sign-logo.png" alt="Coast Sign logo" width="600" height="140" loading="lazy" decoding="async"></div>
+                        <div class="meta">
+                            <h3>Coast Sign</h3>
+                            <div class="title">Help Desk Support</div>
+                            <div class="when">MAY 2023 — DEC 2024 · ANAHEIM, CA</div>
                         </div>
                     </div>
+                    <ul>
+                        <li>Delivered technical assistance across various departments, successfully enhancing system reliability in a manufacturing setting</li>
+                        <li>Configured and utilized networking equipment such as crimpers, punch-down tools, and VLANs to ensure stable and effective connectivity</li>
+                    </ul>
+                    <div class="wins">
+                        <div class="wins-label">Key accomplishments</div>
+                        <ul>
+                            <li><strong>Network Infrastructure Setup:</strong> Configured and deployed network switches and hubs, resulting in a <strong>20% improvement in data flow efficiency</strong> across departments</li>
+                            <li><strong>Increased remote access uptime by 85%</strong>, facilitating seamless VPN connectivity for both iOS and Android devices</li>
+                        </ul>
+                    </div>
+                </article>
 
-                    <div class="quirk-card">
-                        <div class="quirk-name">Governance & Documentation</div>
-                        <p>ITIL 4, data classification, access reviews, vendor risk evaluation, incident reporting, knowledge base authoring</p>
-                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar empty"></div>
+                <article class="job reveal">
+                    <div class="job-head">
+                        <div class="plate square"><img src="images/litigation-practice-group-logo.png" alt="Litigation Practice Group logo" width="400" height="400" loading="lazy" decoding="async"></div>
+                        <div class="meta">
+                            <h3>Litigation Practice Group</h3>
+                            <div class="title">Help Desk Support I</div>
+                            <div class="when">JUN 2022 — MAY 2023 · TUSTIN, CA</div>
                         </div>
                     </div>
+                    <ul>
+                        <li>Managed 30–50 support tickets weekly for attorneys and staff</li>
+                        <li>Collaborated on process improvements to boost team efficiency</li>
+                    </ul>
+                    <div class="wins">
+                        <div class="wins-label">Key accomplishments</div>
+                        <ul>
+                            <li>Created knowledge base that enabled <strong>30% of tickets to be resolved independently</strong></li>
+                            <li>Achieved <strong>95% first-call resolution</strong>, increasing satisfaction scores by <strong>15%</strong></li>
+                            <li>Introduced ticket prioritization system for faster response times</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
 
-                    <div class="quirk-card">
-                        <div class="quirk-name">Platforms & Tools</div>
-                        <p>Microsoft 365 Admin, Exchange Online, SharePoint, Windows 10/11, Linux, Zendesk, Oomnitza</p>
-                        <div class="quirk-level" role="img" aria-label="Skill level: 4 out of 5">
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar"></div>
-                            <div class="power-bar empty"></div>
-                        </div>
-                    </div>
+            <section id="skills" aria-labelledby="skills-h">
+                <div class="sec-head"><span class="tag">// 03</span><h2 id="skills-h">Capability Modules — Skills</h2><span class="rule"></span></div>
+                <div class="skills">
+                    <div class="skill reveal"><h3><span class="pfx" aria-hidden="true">&gt;_</span> Identity &amp; Access Management</h3><p>Entra ID (hybrid), Active Directory, Conditional Access, access reviews, B2B/external identity, provisioning/deprovisioning, SSO</p></div>
+                    <div class="skill reveal"><h3><span class="pfx" aria-hidden="true">&gt;_</span> Security Operations</h3><p>Incident response &amp; documentation, email security analysis (SPF/DKIM/DMARC), phishing/BEC identification, endpoint isolation</p></div>
+                    <div class="skill reveal"><h3><span class="pfx" aria-hidden="true">&gt;_</span> Automation &amp; Scripting</h3><p>PowerShell, Microsoft Graph PowerShell SDK, automated compliance auditing &amp; reporting</p></div>
+                    <div class="skill reveal"><h3><span class="pfx" aria-hidden="true">&gt;_</span> Governance &amp; Documentation</h3><p>ITIL 4, data classification, access reviews, vendor risk evaluation, incident reporting, knowledge base authoring</p></div>
+                    <div class="skill wide reveal"><h3><span class="pfx" aria-hidden="true">&gt;_</span> Platforms &amp; Tools</h3><p>Microsoft 365 Admin, Exchange Online, SharePoint, Windows 10/11, Linux, Zendesk, Oomnitza</p></div>
                 </div>
             </section>
 
-            <!-- Experience Section -->
-            <section class="section" id="experience" aria-labelledby="experience-title" data-animate>
-                <h2 class="section-title" id="experience-title">🏆 Experience</h2>
-
-                <article class="experience-item">
-                    <div class="experience-header">
-                        <div class="experience-details">
-                            <h3 class="company-name">Tricon Residential</h3>
-                            <div class="job-title">Desktop Support Specialist</div>
-                            <div class="job-date">December 2024 – Present | Tustin, CA</div>
-                            <div class="job-description">
-                                • Administered Entra ID hybrid identity for ~1,500 employees across 11 offices, managing provisioning, access control, and least-privilege enforcement<br>
-                                • Provided remote technical support for 5–6 offices nationwide (out of 11 total locations)<br>
-                                • Consistently ranked top performer in Freshservice and Zendesk ticket resolution<br>
-                                <strong>Key Accomplishments:</strong><br>
-                                • <strong>Designed external access lifecycle process</strong> using Entra ID access reviews — provisioning, business-owner accountability, and guest/vendor offboarding<br>
-                                • <strong>Conducted identity governance audit</strong> to identify stale/unused guest and external accounts by risk profile<br>
-                                • <strong>Automated Entra ID compliance auditing</strong> with PowerShell and Microsoft Graph, producing structured group membership and access-anomaly reports<br>
-                                • <strong>First responder on a social engineering incident</strong> (IT-support impersonation, malicious PowerShell) — endpoint isolation, evidence capture, and post-incident report<br>
-                                • Analyzed email headers and SPF/DKIM/DMARC results to identify BEC and phishing precursors to voice-based social engineering<br>
-                                • Led adaptation during Freshservice → Zendesk transition, maintaining high performance
-                            </div>
-                        </div>
-                        <div class="company-logo">
-                            <img src="https://res.cloudinary.com/triconresidential/images/f_auto,q_auto/v1763162088/website_uploads/tricon-social-1200x630-1/tricon-social-1200x630-1.png?_i=AA"
-                                 alt="Tricon Residential Logo"
-                                 loading="lazy"
-                                 decoding="async">
-                        </div>
-                    </div>
-                </article>
-
-                <article class="experience-item">
-                    <div class="experience-header">
-                        <div class="experience-details">
-                            <h3 class="company-name">Coast Sign</h3>
-                            <div class="job-title">Help Desk Support</div>
-                            <div class="job-date">May 2023 – December 2024 | Anaheim, CA</div>
-                            <div class="job-description">
-                                • Delivered technical assistance across various departments, successfully enhancing system reliability in a manufacturing setting<br>
-                                • Configured and utilized networking equipment such as crimpers, punch-down tools, and VLANs to ensure stable and effective connectivity<br>
-                                <strong>Key Accomplishments:</strong><br>
-                                • <strong>Network Infrastructure Setup:</strong> Configured and deployed network switches and hubs, resulting in a <strong>20% improvement in data flow efficiency</strong> across departments<br>
-                                • <strong>Increased remote access uptime by 85%</strong>, facilitating seamless VPN connectivity for both iOS and Android devices
-                            </div>
-                        </div>
-                        <div class="company-logo">
-                            <img src="https://coastsign.com/wp-content/uploads/2020/12/CoastSign_Logo-2020.png"
-                                 alt="Coast Sign Logo"
-                                 loading="lazy"
-                                 decoding="async">
-                        </div>
-                    </div>
-                </article>
-
-                <article class="experience-item">
-                    <div class="experience-header">
-                        <div class="experience-details">
-                            <h3 class="company-name">Litigation Practice Group</h3>
-                            <div class="job-title">Help Desk Support I</div>
-                            <div class="job-date">June 2022 – May 2023 | Tustin, CA</div>
-                            <div class="job-description">
-                                • Managed 30–50 support tickets weekly for attorneys and staff<br>
-                                • Collaborated on process improvements to boost team efficiency<br>
-                                <strong>Key Accomplishments:</strong><br>
-                                • Created knowledge base that enabled <strong>30% of tickets to be resolved independently</strong><br>
-                                • Achieved <strong>95% first-call resolution</strong>, increasing satisfaction scores by <strong>15%</strong><br>
-                                • Introduced ticket prioritization system for faster response times
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </section>
-
-            <!-- Certifications Section -->
-            <section class="section" id="certifications" aria-labelledby="certifications-title" data-animate>
-                <h2 class="section-title" id="certifications-title">🎖️ Certifications</h2>
-                <div class="quirk-container">
-
-                    <div class="quirk-card">
-                        <div class="cert-image-container">
-                            <img src="https://www.clemson.edu/centers-institutes/thinkclemson/images/security-plus.png"
-                                 alt="CompTIA Security+ Certification Badge"
-                                 style="width:120px;"
-                                 loading="lazy"
-                                 decoding="async">
-                        </div>
-                        <div class="quirk-name">CompTIA Security+ (SY0-701)</div>
+            <section id="certifications" aria-labelledby="certs-h">
+                <div class="sec-head"><span class="tag">// 04</span><h2 id="certs-h">Verified Credentials</h2><span class="rule"></span></div>
+                <div class="certs">
+                    <article class="cert reveal">
+                        <div class="badge-plate"><img src="images/comptia-security-plus.png" alt="CompTIA Security+ certification badge" width="300" height="250" loading="lazy" decoding="async"></div>
+                        <h3>CompTIA Security+ <span class="cert-code">SY0-701</span></h3>
                         <p>Validated expertise in cybersecurity threats, risk management, and incident response.</p>
-                    </div>
-
-                    <div class="quirk-card">
-                        <div class="cert-image-container">
-                            <img src="https://www.kindpng.com/picc/m/440-4408676_comptia-network-comptia-security-sy0-501-hd-png.png"
-                                 alt="CompTIA Network+ Certification Badge"
-                                 style="width:180px;"
-                                 loading="lazy"
-                                 decoding="async">
-                        </div>
-                        <div class="quirk-name">CompTIA Network+ (N10-008)</div>
+                        <div class="stat verified">● VERIFIED</div>
+                    </article>
+                    <article class="cert reveal">
+                        <div class="badge-plate"><img src="images/comptia-network-plus.png" alt="CompTIA Network+ certification badge" width="672" height="352" loading="lazy" decoding="async"></div>
+                        <h3>CompTIA Network+ <span class="cert-code">N10-008</span></h3>
                         <p>Proven skills in network configuration, troubleshooting, and security fundamentals.</p>
-                    </div>
-
-                    <div class="quirk-card">
-                        <div class="cert-image-container">
-                            <img src="https://badges.peoplecert.org/Badges/Template/en/1140/63804148-665A-4881-AAC6-EAEC58799A85"
-                                 alt="ITIL 4 Foundation Certification Badge"
-                                 style="width:140px;"
-                                 loading="lazy"
-                                 decoding="async">
-                        </div>
-                        <div class="quirk-name">ITIL 4 Foundation</div>
+                        <div class="stat verified">● VERIFIED</div>
+                    </article>
+                    <article class="cert reveal">
+                        <div class="badge-plate"><img src="images/itil-badge.png" alt="ITIL 4 Foundation certification badge" width="1200" height="627" loading="lazy" decoding="async"></div>
+                        <h3>ITIL 4 Foundation</h3>
                         <p>Certified in IT service management best practices for efficient support delivery.</p>
-                    </div>
-
-                    <div class="quirk-card">
-                        <div class="quirk-name">Microsoft SC-300: Identity and Access Administrator</div>
-                        <p>In Progress (target: Q4 2026)</p>
-                    </div>
-
-                    <!-- Swap in the official badge image once earned -->
-
+                        <div class="stat verified">● VERIFIED</div>
+                    </article>
+                    <article class="cert reveal">
+                        <div class="badge-plate text-badge" aria-hidden="true">BADGE<br>PENDING</div>
+                        <h3>Microsoft SC-300</h3>
+                        <p>Identity and Access Administrator — the next credential in the queue.</p>
+                        <div class="stat progress">● IN PROGRESS</div>
+                    </article>
                 </div>
             </section>
 
-            <!-- Education Section -->
-            <section class="section" id="education" aria-labelledby="education-title" data-animate>
-                <h2 class="section-title" id="education-title">🎓 Education</h2>
-
-                <article class="experience-item">
-                    <div class="experience-header">
-                        <div class="experience-details">
-                            <h3 class="company-name">Fullerton College</h3>
-                            <div class="job-title">A.A.S. in Computer Information Systems</div>
-                            <div class="job-date">Completed May 2022</div>
-                        </div>
+            <section id="education" aria-labelledby="edu-h">
+                <div class="sec-head"><span class="tag">// 05</span><h2 id="edu-h">Education</h2><span class="rule"></span></div>
+                <div class="two-col">
+                    <div class="edu reveal">
+                        <h3>Fullerton College</h3>
+                        <div class="deg">A.A.S. in Computer Information Systems</div>
+                        <p>COMPLETED · MAY 2022</p>
                     </div>
-                </article>
-
-                <article class="experience-item">
-                    <div class="experience-header">
-                        <div class="experience-details">
-                            <h3 class="company-name">Western Governors University (WGU)</h3>
-                            <div class="job-title">B.S. in Cybersecurity</div>
-                            <div class="job-date">In Progress</div>
-                        </div>
+                    <div class="edu reveal">
+                        <h3>Western Governors University (WGU)</h3>
+                        <div class="deg">B.S. in Cybersecurity</div>
+                        <p>PLANNED — NEXT STEP AFTER DEBT PAYOFF</p>
                     </div>
-                </article>
+                </div>
             </section>
 
-            <!-- Contact Section -->
-            <section class="section" id="contact" aria-labelledby="contact-title" data-animate>
-                <h2 class="section-title" id="contact-title">📞 Contact Information</h2>
-                <div class="contact-info">
-                    <a href="mailto:juanduran56145@gmail.com" class="contact-item" aria-label="Email Juan Duran">
-                        📧 juanduran56145@gmail.com
-                    </a>
-                    <a href="https://www.linkedin.com/in/jduran-it" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="Visit LinkedIn profile">
-                        🔗 www.linkedin.com/in/jduran-it
-                    </a>
-                    <a href="https://github.com/jduran561" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="Visit GitHub profile">
-                        💻 github.com/jduran561
-                    </a>
-                    <span class="contact-item" aria-label="Location">
-                        📍 Anaheim, California
-                    </span>
+            <section id="contact" aria-labelledby="contact-h">
+                <div class="sec-head"><span class="tag">// 06</span><h2 id="contact-h">Open a Channel</h2><span class="rule"></span></div>
+                <div class="contact-panel reveal">
+                    <h3>Hiring for IAM or security operations?</h3>
+                    <p>Juan is seeking an Identity &amp; Access Management or Security Analyst role in the Orange County – LA area. Fastest response is email or LinkedIn.</p>
+                    <div class="cta-row tight">
+                        <a class="btn primary" href="mailto:juanduran56145@gmail.com">juanduran56145@gmail.com</a>
+                        <a class="btn" href="https://www.linkedin.com/in/jduran-it" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                        <a class="btn" href="https://github.com/jduran561" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
                 </div>
             </section>
         </main>
 
-        <!-- Performance Metrics Footer -->
-        <footer class="site-footer">
-            <div class="performance-metrics" id="performanceMetrics">
-                <button class="perf-toggle" id="perfToggle" aria-label="Toggle performance metrics">
-                    ⚡ Performance
-                </button>
-                <div class="perf-details" id="perfDetails" style="display: none;">
-                    <div class="perf-item">
-                        <span class="perf-label">Load Time:</span>
-                        <span class="perf-value" id="loadTime">--</span>
-                    </div>
-                    <div class="perf-item">
-                        <span class="perf-label">DOM Ready:</span>
-                        <span class="perf-value" id="domReady">--</span>
-                    </div>
-                    <div class="perf-item">
-                        <span class="perf-label">Resources:</span>
-                        <span class="perf-value" id="resources">--</span>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-text">
-                © 2026 Juan Duran | Built with Azure Static Web Apps
-            </div>
+        <footer>
+            <span>© 2026 JUAN DURAN</span>
+            <span>BUILT WITH AZURE STATIC WEB APPS</span>
+            <span class="r">ALL LOGOS &amp; BADGES SELF-HOSTED</span>
         </footer>
     </div>
 
-    <!-- External JavaScript -->
-    <script src="script.js"></script>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
